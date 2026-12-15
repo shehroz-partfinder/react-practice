@@ -1,0 +1,99 @@
+{
+  "makes": [
+    { "brandName": "suzuki", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
+    { "brandName": "toyota", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
+    { "brandName": "honda", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
+    { "brandName": "nissan", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
+    { "brandName": "mitsubishi", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
+    { "brandName": "mazda", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
+    { "brandName": "daihatsu", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
+    { "brandName": "subaru", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
+    { "brandName": "isuzu", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
+    { "brandName": "lexus", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
+    { "brandName": "hyundai", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
+    { "brandName": "kia", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
+    { "brandName": "bmw", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
+    { "brandName": "audi", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
+    { "brandName": "volkswagen", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
+    { "brandName": "ford", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
+    { "brandName": "chevrolet", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
+    { "brandName": "changan", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
+    { "brandName": "mg", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
+    { "brandName": "proton", "logo": "/images/makes/mercedes-benz-logo-1933.png" }
+  ],
+
+  "listings": [
+    {
+      "id": 1,
+      "image": "/images/available-for-all-models-of-toyota-2019-city-pre-collision-sensor-used-88181-12030-21832-1.webp",
+      "description": "Subaru Forester 2014–2015, Xenon HID Headlight Ballast Control Unit Used with Igniter & D4S Bulb, Used 85967-B2040",
+      "warranty": "7 Days Checking Warranty",
+      "availability": "In Stock",
+      "condition": "Used - Good",
+      "delivery": "Worldwide Shipping"
+    },
+    {
+      "id": 2,
+      "image": "/images/available-for-all-models-of-toyota-2019-city-pre-collision-sensor-used-88181-12030-21832-1.webp",
+      "description": "Toyota Corolla 2014–2016, Front Bumper Reinforcement Beam Used 52021-02530",
+      "warranty": "No Warranty",
+      "availability": "In Stock",
+      "condition": "Used - Excellent",
+      "delivery": "Local Delivery Available"
+    },
+    {
+      "id": 3,
+      "image": "/images/available-for-all-models-of-toyota-2019-city-pre-collision-sensor-used-88181-12030-21832-1.webp",
+      "description": "Honda Civic 2016–2018, Left Side Headlight Assembly LED Used 33150-TBA-A11",
+      "warranty": "15 Days Checking Warranty",
+      "availability": "Limited Stock",
+      "condition": "Used - Good",
+      "delivery": "International Shipping Available"
+    },
+    {
+      "id": 4,
+      "image": "/images/available-for-all-models-of-toyota-2019-city-pre-collision-sensor-used-88181-12030-21832-1.webp",
+      "description": "Suzuki Cultus 2017–2020, Engine Control Module ECU Used 33920-68R50",
+      "warranty": "7 Days Checking Warranty",
+      "availability": "In Stock",
+      "condition": "Used - Excellent",
+      "delivery": "Worldwide Shipping"
+    },
+    {
+      "id": 5,
+      "image": "/images/available-for-all-models-of-toyota-2019-city-pre-collision-sensor-used-88181-12030-21832-1.webp",
+      "description": "Nissan Dayz 2013–2018, Power Steering Pump Used 49110-6A00A",
+      "warranty": "No Warranty",
+      "availability": "Out of Stock",
+      "condition": "Used - Fair",
+      "delivery": "Not Available"
+    },
+    {
+      "id": 6,
+      "image": "/images/available-for-all-models-of-toyota-2019-city-pre-collision-sensor-used-88181-12030-21832-1.webp",
+      "description": "Mitsubishi Lancer 2008–2015, Alternator Assembly Used 1800A280",
+      "warranty": "30 Days Checking Warranty",
+      "availability": "In Stock",
+      "condition": "Used - Good",
+      "delivery": "International Shipping Available"
+    },
+    {
+      "id": 7,
+      "image": "/images/available-for-all-models-of-toyota-2019-city-pre-collision-sensor-used-88181-12030-21832-1.webp",
+      "description": "Hyundai Tucson 2016–2020, Rear Tail Light Left Side Used 92401-D3500",
+      "warranty": "7 Days Checking Warranty",
+      "availability": "Limited Stock",
+      "condition": "Used - Excellent",
+      "delivery": "Local Delivery Available"
+    },
+    {
+      "id": 8,
+      "image": "/images/available-for-all-models-of-toyota-2019-city-pre-collision-sensor-used-88181-12030-21832-1.webp",
+      "description": "Kia Sportage 2017–2021, Front Brake Caliper Right Side Used 58110-D9A00",
+      "warranty": "15 Days Checking Warranty",
+      "availability": "In Stock",
+      "condition": "Used - Good",
+      "delivery": "Worldwide Shipping"
+    }
+  ]
+}
