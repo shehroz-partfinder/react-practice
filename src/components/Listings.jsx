@@ -1,14 +1,14 @@
 import Listing from "./Listing";
 import { useState, useEffect } from "react";
+import { getListings } from "../api/Api";
 
 function Listings() {
   const [listings, setListings] = useState([]);
 
   useEffect(() => {
-    fetch('http://localhost:3000/listings')
-      .then(response => response.json())
-      .then(data => {
-        return setListings(data);
+    getListings()
+      .then(response => {
+        return setListings(response.data)
       })
       .catch(error => console.log(error))
   }, [])
@@ -18,11 +18,14 @@ function Listings() {
         <p className="text-center text-2xl font-bold  mb-10">Discover Best Deals on Used Spare Parts for Sale</p>
         <div className="p-4 flex flex-wrap justify-center gap-5">
           {
-            listings.map(list => (
+            listings && listings.length > 0 ? (listings.map(list => (
               <Listing key={list.id} list={list} />
             ))
+            ) :
+              (
+                <p>No Listings Found!</p>
+              )
           }
-
         </div>
       </section >
 

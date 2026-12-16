@@ -6,7 +6,7 @@ function Hero() {
           <h1 className="text-3xl font-medium">Compare Prices of Car Parts from Top Sellers in Pakistan
           </h1>
           <div className="flex gap-x-6 justify-center items-center py-2">
-            <div className="form border-2 border-orange-800 rounded-sm w-1/2 max-w-2xs p-4 bg-white">
+            <div className="form border-2 border-orange-800 rounded-sm w-1/2 max-w-xs p-5 bg-white">
               <form action="">
                 <p className="text-sm font-semibold">100% FREE</p>
                 <p className="text-orange-800 font-bold text-lg mb-3">Search Your Part Here</p>
