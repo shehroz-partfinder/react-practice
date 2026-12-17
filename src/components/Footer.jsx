@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom"
 const Footer = () => {
   return (
     <section className="px-25 pt-10 pb-3 bg-[#383d44] text-white">
@@ -10,7 +11,11 @@ const Footer = () => {
         <div className="col px-4">
           <p className="text-orange-600 mb-3 font-semibold">Informaiton</p>
           <ul className="flex flex-col text-sm gap-2">
-            <li>About Us</li>
+            <li>
+              <Link to='/about-us'>
+                About Us
+              </Link>
+            </li>
             <li>Terms & Condition</li>
             <li>Privacy Policy</li>
           </ul>

@@ -11,10 +11,10 @@ function Header() {
         </div>
         <div className="btns">
           <nav className=" flex justify-between items-center gap-x-4 ">
-            <Link to={'/supplier-login'} className="py-1 px-6 rounded-full bg-slate-300 text-black text-sm">
+            <Link to={'/login'} className="py-1 px-6 rounded-full bg-slate-300 text-black text-sm">
               Supplier Login
             </Link>
-            <Link to={'/about-us'} className="py-1 px-6 rounded-full bg-orange-800 text-sm text-white">
+            <Link to='/about-us' className="py-1 px-6 rounded-full bg-orange-600 text-sm text-white">
               About
             </Link>
           </nav>
