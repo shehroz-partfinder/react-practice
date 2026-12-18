@@ -95,5 +95,12 @@
       "condition": "Used - Good",
       "delivery": "Worldwide Shipping"
     }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "name": "shehroz",
+      "password": "password"
+    }
   ]
 }

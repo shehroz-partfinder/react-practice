@@ -1,6 +1,18 @@
 import { Link } from "react-router-dom";
-
+import { User, ChevronDown } from "lucide-react";
+import { useState } from "react";
+import { logout } from "../api/auth";
 function Header() {
+  const [isLoggedIn, setIsLoggedIn] = useState(() => localStorage.getItem('name'));
+  const [activeDropdown, setActiveDropdown] = useState(false);
+  const signOut = () => {
+    logout();
+    setIsLoggedIn(false);
+  }
+  const toggleDropDown = () => {
+    setActiveDropdown(!activeDropdown);
+  }
+
   return (
     <>
       <header className="px-12 py-2 flex justify-between items-center">
@@ -11,15 +23,42 @@ function Header() {
         </div>
         <div className="btns">
           <nav className=" flex justify-between items-center gap-x-4 ">
-            <Link to={'/login'} className="py-1 px-6 rounded-full bg-slate-300 text-black text-sm">
-              Supplier Login
-            </Link>
+            {
+              isLoggedIn ? (
+                <div
+                  onClick={toggleDropDown}
+                  className="account relative">
+                  <div className="flex justify-between items-center gap-x-1 cursor-pointer">
+                    <span className="rounded-full p-2 border-2 border-gray-300 bg-[#dfdfdf] cursor-pointer ">
+                      <User size={16} />
+                    </span>
+                    <span className="text-sm font-medium text-black">Hi, Shehroz</span>
+                    <ChevronDown size={16} />
+                  </div>
+                  {
+                    activeDropdown && (
+                      <div
+                        className="dropdown absolute top-10 mt-2 w-32 rounded-lg bg-white shadow-lg border border-gray-300 p-2 z-50">
+                        <button
+                          onClick={signOut}
+                          className="w-full text-left px-3 py-2 text-md font-medium hover:bg-gray-100 cursor-pointer rounded-lg">
+                          Logout
+                        </button>
+                      </div>
+                    )
+                  }
+                </div>
+              ) : (<Link to={'/login'} className="py-1 px-6 rounded-full bg-slate-300 text-black text-sm">
+                Supplier Login
+              </Link>)
+            }
+
             <Link to='/about-us' className="py-1 px-6 rounded-full bg-orange-600 text-sm text-white">
               About
             </Link>
           </nav>
-        </div>
-      </header>
+        </div >
+      </header >
     </>
   )
 }

@@ -1,7 +1,7 @@
 const FormButton = ({ children, className }) => {
   return (
     <>
-      <button className={className}>
+      <button type="submit" className={className}>
         {children}
       </button>
     </>
