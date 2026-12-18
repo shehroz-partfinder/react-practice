@@ -41,16 +41,27 @@ function Header() {
                         className="dropdown absolute top-10 mt-2 w-32 rounded-lg bg-white shadow-lg border border-gray-300 p-2 z-50">
                         <button
                           onClick={signOut}
-                          className="w-full text-left px-3 py-2 text-md font-medium hover:bg-gray-100 cursor-pointer rounded-lg">
+                          className="w-full text-left px-3 py-2 text-sm font-medium hover:bg-gray-100 cursor-pointer rounded-lg">
                           Logout
                         </button>
+                        <Link to='/dashboard' className="w-full text-left px-3 py-2 text-sm font-medium hover:bg-gray-100 cursor-pointer rounded-lg">
+                          Dashboard
+                        </Link>
                       </div>
                     )
                   }
                 </div>
-              ) : (<Link to={'/login'} className="py-1 px-6 rounded-full bg-slate-300 text-black text-sm">
-                Supplier Login
-              </Link>)
+              ) : (
+                <>
+                  <Link to={'/login'} className="py-1 px-6 rounded-full bg-slate-300 text-black text-sm">
+                    Supplier Login
+                  </Link>
+                  <Link to="/members/signup"
+                    className="py-1 px-6 rounded-full bg-orange-600 text-white text-sm">
+                    Become a Supplier
+                  </Link>
+                </>
+              )
             }
 
             <Link to='/about-us' className="py-1 px-6 rounded-full bg-orange-600 text-sm text-white">

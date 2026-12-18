@@ -5,6 +5,8 @@ import AboutPage from './pages/AboutPage'
 import LoginPage from './pages/LoginPage'
 import NotFound from './pages/NotFound'
 import { Route, Routes, BrowserRouter } from 'react-router-dom'
+import MembersSignUpPage from './pages/MembersSignUpPage'
+import Dashboard from './components/Dashboard'
 
 function App() {
   return (
@@ -16,6 +18,8 @@ function App() {
             <Route path='/about-us' element={<AboutPage />} />
           </Route>
           <Route path='/login' element={<LoginPage />} />
+          <Route path='/members/signup' element={<MembersSignUpPage />} />
+          <Route path='/dashboard' element={<Dashboard />} />
           <Route path='*' element={<NotFound />} />
         </Routes>
       </BrowserRouter >
