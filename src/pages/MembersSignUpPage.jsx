@@ -1,27 +1,31 @@
 import logo from '../../public/images/pf-pakistan-logo.webp';
 import { Check } from 'lucide-react';
 import FormButton from '../components/FormButton';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { useEffect, useState } from 'react';
 import { cities as getCities } from '../api/Api';
+import { register } from '../api/auth';
+import Spiral from "@/components/spiral";
+
 
 const MembersSignUpPage = () => {
-  const [name, setName] = useState('')
-  const [businessName, setBusinessName] = useState('')
-  const [location, setLocation] = useState('')
-  const [partConditions, setPartConditions] = useState('')
-  const [whatsApp, setWhatsApp] = useState('')
-  const [cities, setCities] = useState([])
+  let navigate = useNavigate();
+  console.log("navigate is: " + navigate)
+  const [formData, setFormData] = useState({
+    name: '',
+    business_name: '',
+    location: '',
+    whattsapp: '',
+    parts_condition: '',
+  })
 
-  const handleForm = (e) => {
-    e.preventDefault();
-    console.log('here');
-  }
+  const [errors, setErrors] = useState('')
+  const [loader, setLoader] = useState(false);
+  const [cities, setCities] = useState([])
 
   useEffect(() => {
     getCities()
       .then(response => {
-        console.log(response.data);
         setCities(response.data)
         console.log("cities:" + cities)
       })
@@ -29,6 +33,67 @@ const MembersSignUpPage = () => {
         console.log(error);
       })
   }, [])
+
+  function validateForm(formData) {
+    if (formData.name === '') {
+      setErrors("Name is missing")
+      return false
+    } if (formData.business_name === '') {
+      setErrors("Business Name is missing")
+      return false
+    } if (formData.location === '') {
+      setErrors("Location is missing")
+      return false
+    }
+    if (formData.whattsapp === '') {
+      setErrors("whatsapp number is missing")
+      return false
+    } if (formData.parts_condition === '') {
+      setErrors("Part Condition is Missing")
+      return false
+    }
+    setErrors('')
+    return true
+  }
+  const handleForm = (e) => {
+    e.preventDefault()
+    setLoader(true)
+
+    if (!validateForm(formData)) {
+      setLoader(false)
+      return
+    }
+
+    console.log('here')
+    setErrors('')
+    register(formData)
+      .then(response => {
+        console.log("respinse data is: " + response.data)
+        if (response.data)
+          setFormData({
+            name: '',
+            business_name: '',
+            location: '',
+            whattsapp: '',
+            parts_condition: '',
+          });
+        navigate('/login')
+      })
+      .catch(error => {
+        console.log(error);
+        setErrors('Something Went Wrong')
+      }).finally(() => {
+        setLoader(false)
+      })
+  }
+
+  const handleChange = (e) => {
+    console.log(formData)
+    setFormData({
+      ...formData,
+      [e.target.name]: e.target.value
+    })
+  }
 
   return (
     <>
@@ -69,27 +134,40 @@ const MembersSignUpPage = () => {
                 Boost Your Sales Now!</h1>
               <div className="input-wrapper flex flex-col mb-2">
                 <label htmlFor="name" className='text-gray-500 mb-2 font-semibold'>Your Name</label>
-                <input id='name' className='rounded-full bg-white border border-gray-200 p-1 pl-3' type="text" name='name' placeholder='Enter Your Name' />
+                <input id='name'
+                  name='name'
+                  value={formData.name}
+                  onChange={handleChange}
+                  className='rounded-full bg-white border border-gray-200 p-1 pl-3' type="text" placeholder='Enter Your Name' />
               </div>
               <div className="input-wrapper flex flex-col mb-2">
                 <label htmlFor="business_name" className='text-gray-500 mb-2 font-semibold'>Business Name</label>
                 <input id='business_name' className='rounded-full bg-white border border-gray-200 p-1 pl-3'
                   type="text"
+                  value={formData.business_name}
+                  onChange={handleChange}
                   name='business_name'
                   placeholder='Enter Business Name' />
               </div>
               <div className="input-wrapper flex flex-col mb-2">
                 <label htmlFor="business_location" className='text-gray-500 mb-2 font-semibold'>Business Location</label>
-                <select name="business_location" id="business_location" defaultValue="" className='rounded-full bg-white border border-gray-200 p-1 pl-3'>
+                <select name="location"
+                  value={formData.location}
+                  onChange={handleChange}
+                  id="business_location" defaultValue="" className='rounded-full bg-white border border-gray-200 p-1 pl-3'>
                   <option value="" disabled>Select Business Location</option>
                   {cities.map((city) => (
                     <option key={city.id} value={city.name}>{city.name}</option>
                   ))}
                 </select>
+
               </div>
               <div className="input-wrapper flex flex-col mb-2">
                 <label htmlFor="parts_condition" className='text-gray-500 mb-2 font-semibold'>Parts Condition You Offer</label>
-                <select name="parts_condition" id="parts_condition" className='rounded-full bg-white border border-gray-200 p-1 pl-3'>
+                <select name="parts_condition"
+                  value={formData.parts_condition}
+                  onChange={handleChange}
+                  id="parts_condition" className='rounded-full bg-white border border-gray-200 p-1 pl-3'>
                   <option value="" disabled>
                     Select Part Condition
                   </option>
@@ -97,16 +175,31 @@ const MembersSignUpPage = () => {
                   <option value="new parts">New Parts</option>
                   <option value="both">Both</option>
                 </select>
-
               </div>
               <div className="input-wrapper flex flex-col mb-4">
-                <label htmlFor="whatsapp" className='text-gray-500 mb-2 font-semibold'>WhatsApp</label>
-                <input id='whatsapp' className='rounded-full bg-white border border-gray-200 p-1 pl-3' type="tel" name='whatsapp' placeholder='+92 23232233' />
+                <label htmlFor="whattsapp" className='text-gray-500 mb-2 font-semibold'>WhatsApp</label>
+                <input id='whattsapp'
+                  value={formData.whattsapp}
+                  onChange={handleChange}
+                  className='rounded-full bg-white border border-gray-200 p-1 pl-3' type="tel" name='whattsapp' placeholder='+92 23232233' />
               </div>
+              {
+                errors && (
+                  <div className="alert mb-2 bg-red-200  p-2 text-red-600 rounded-sm">
+                    {errors}
+                  </div>
+                )
+              }
+
               <FormButton className="text-lg mb-2 font-medium rounded-full py-2 bg-orange-600 text-white text-center w-full cursor-pointer flex items-center justify-center gap-1" >
                 Sign Up
+                {
+                  loader && (
+                    <Spiral className="size-8" />
+                  )
+                }
               </FormButton>
-              <p>Already have an account? <span className='text-blue-500'>
+              <p className='text-center'>Already have an account? <span className='text-blue-500'>
                 <Link to="/login">
                   Login Here!
                 </Link>
