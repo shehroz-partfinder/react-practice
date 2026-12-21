@@ -1,30 +1,109 @@
 {
   "makes": [
-    { "brandName": "suzuki", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
-    { "brandName": "toyota", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
-    { "brandName": "honda", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
-    { "brandName": "nissan", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
-    { "brandName": "mitsubishi", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
-    { "brandName": "mazda", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
-    { "brandName": "daihatsu", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
-    { "brandName": "subaru", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
-    { "brandName": "isuzu", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
-    { "brandName": "lexus", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
-    { "brandName": "hyundai", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
-    { "brandName": "kia", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
-    { "brandName": "bmw", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
-    { "brandName": "audi", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
-    { "brandName": "volkswagen", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
-    { "brandName": "ford", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
-    { "brandName": "chevrolet", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
-    { "brandName": "changan", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
-    { "brandName": "mg", "logo": "/images/makes/mercedes-benz-logo-1933.png" },
-    { "brandName": "proton", "logo": "/images/makes/mercedes-benz-logo-1933.png" }
+    {
+      "brandName": "suzuki",
+      "logo": "/images/makes/mercedes-benz-logo-1933.png",
+      "id": "yNK3lOGawi4"
+    },
+    {
+      "brandName": "toyota",
+      "logo": "/images/makes/mercedes-benz-logo-1933.png",
+      "id": "QakNbh-k_Y8"
+    },
+    {
+      "brandName": "honda",
+      "logo": "/images/makes/mercedes-benz-logo-1933.png",
+      "id": "JyIe-SPI_Ro"
+    },
+    {
+      "brandName": "nissan",
+      "logo": "/images/makes/mercedes-benz-logo-1933.png",
+      "id": "69i_V0a1el4"
+    },
+    {
+      "brandName": "mitsubishi",
+      "logo": "/images/makes/mercedes-benz-logo-1933.png",
+      "id": "JbSh2jLE97A"
+    },
+    {
+      "brandName": "mazda",
+      "logo": "/images/makes/mercedes-benz-logo-1933.png",
+      "id": "tLK5b3_64o0"
+    },
+    {
+      "brandName": "daihatsu",
+      "logo": "/images/makes/mercedes-benz-logo-1933.png",
+      "id": "xoz3jYiOoIg"
+    },
+    {
+      "brandName": "subaru",
+      "logo": "/images/makes/mercedes-benz-logo-1933.png",
+      "id": "ywl8VThcZg4"
+    },
+    {
+      "brandName": "isuzu",
+      "logo": "/images/makes/mercedes-benz-logo-1933.png",
+      "id": "gLcM4ZLcQ84"
+    },
+    {
+      "brandName": "lexus",
+      "logo": "/images/makes/mercedes-benz-logo-1933.png",
+      "id": "Xqf525D1Zgw"
+    },
+    {
+      "brandName": "hyundai",
+      "logo": "/images/makes/mercedes-benz-logo-1933.png",
+      "id": "2s_SvUyCVLc"
+    },
+    {
+      "brandName": "kia",
+      "logo": "/images/makes/mercedes-benz-logo-1933.png",
+      "id": "hzeGqZ6zg20"
+    },
+    {
+      "brandName": "bmw",
+      "logo": "/images/makes/mercedes-benz-logo-1933.png",
+      "id": "aZRpG9wNWzs"
+    },
+    {
+      "brandName": "audi",
+      "logo": "/images/makes/mercedes-benz-logo-1933.png",
+      "id": "oyEjhCQ5Jbo"
+    },
+    {
+      "brandName": "volkswagen",
+      "logo": "/images/makes/mercedes-benz-logo-1933.png",
+      "id": "9mK41UkWJ-E"
+    },
+    {
+      "brandName": "ford",
+      "logo": "/images/makes/mercedes-benz-logo-1933.png",
+      "id": "3EvZyCmB63s"
+    },
+    {
+      "brandName": "chevrolet",
+      "logo": "/images/makes/mercedes-benz-logo-1933.png",
+      "id": "Q7wI0QqM9BQ"
+    },
+    {
+      "brandName": "changan",
+      "logo": "/images/makes/mercedes-benz-logo-1933.png",
+      "id": "-B605vlW6M4"
+    },
+    {
+      "brandName": "mg",
+      "logo": "/images/makes/mercedes-benz-logo-1933.png",
+      "id": "sD1vr9ta2ug"
+    },
+    {
+      "brandName": "proton",
+      "logo": "/images/makes/mercedes-benz-logo-1933.png",
+      "id": "pe9r40a_b_o"
+    }
   ],
-
   "listings": [
     {
-      "id": 1,
+      "id": "1",
       "image": "/images/available-for-all-models-of-toyota-2019-city-pre-collision-sensor-used-88181-12030-21832-1.webp",
       "description": "Subaru Forester 2014–2015, Xenon HID Headlight Ballast Control Unit Used with Igniter & D4S Bulb, Used 85967-B2040",
       "warranty": "7 Days Checking Warranty",
@@ -33,7 +112,7 @@
       "delivery": "Worldwide Shipping"
     },
     {
-      "id": 2,
+      "id": "2",
       "image": "/images/available-for-all-models-of-toyota-2019-city-pre-collision-sensor-used-88181-12030-21832-1.webp",
       "description": "Toyota Corolla 2014–2016, Front Bumper Reinforcement Beam Used 52021-02530",
       "warranty": "No Warranty",
@@ -42,7 +121,7 @@
       "delivery": "Local Delivery Available"
     },
     {
-      "id": 3,
+      "id": "3",
       "image": "/images/available-for-all-models-of-toyota-2019-city-pre-collision-sensor-used-88181-12030-21832-1.webp",
       "description": "Honda Civic 2016–2018, Left Side Headlight Assembly LED Used 33150-TBA-A11",
       "warranty": "15 Days Checking Warranty",
@@ -51,7 +130,7 @@
       "delivery": "International Shipping Available"
     },
     {
-      "id": 4,
+      "id": "4",
       "image": "/images/available-for-all-models-of-toyota-2019-city-pre-collision-sensor-used-88181-12030-21832-1.webp",
       "description": "Suzuki Cultus 2017–2020, Engine Control Module ECU Used 33920-68R50",
       "warranty": "7 Days Checking Warranty",
@@ -60,7 +139,7 @@
       "delivery": "Worldwide Shipping"
     },
     {
-      "id": 5,
+      "id": "5",
       "image": "/images/available-for-all-models-of-toyota-2019-city-pre-collision-sensor-used-88181-12030-21832-1.webp",
       "description": "Nissan Dayz 2013–2018, Power Steering Pump Used 49110-6A00A",
       "warranty": "No Warranty",
@@ -69,7 +148,7 @@
       "delivery": "Not Available"
     },
     {
-      "id": 6,
+      "id": "6",
       "image": "/images/available-for-all-models-of-toyota-2019-city-pre-collision-sensor-used-88181-12030-21832-1.webp",
       "description": "Mitsubishi Lancer 2008–2015, Alternator Assembly Used 1800A280",
       "warranty": "30 Days Checking Warranty",
@@ -78,7 +157,7 @@
       "delivery": "International Shipping Available"
     },
     {
-      "id": 7,
+      "id": "7",
       "image": "/images/available-for-all-models-of-toyota-2019-city-pre-collision-sensor-used-88181-12030-21832-1.webp",
       "description": "Hyundai Tucson 2016–2020, Rear Tail Light Left Side Used 92401-D3500",
       "warranty": "7 Days Checking Warranty",
@@ -87,7 +166,7 @@
       "delivery": "Local Delivery Available"
     },
     {
-      "id": 8,
+      "id": "8",
       "image": "/images/available-for-all-models-of-toyota-2019-city-pre-collision-sensor-used-88181-12030-21832-1.webp",
       "description": "Kia Sportage 2017–2021, Front Brake Caliper Right Side Used 58110-D9A00",
       "warranty": "15 Days Checking Warranty",
@@ -97,20 +176,106 @@
     }
   ],
   "cities": [
-    { "id": 1, "name": "Karachi" },
-    { "id": 2, "name": "Lahore" },
-    { "id": 3, "name": "Islamabad" },
-    { "id": 4, "name": "Faisalabad" },
-    { "id": 5, "name": "Rawalpindi" },
-    { "id": 6, "name": "Multan" },
-    { "id": 7, "name": "Peshawar" },
-    { "id": 8, "name": "Quetta" }
+    {
+      "id": "1",
+      "name": "Karachi"
+    },
+    {
+      "id": "2",
+      "name": "Lahore"
+    },
+    {
+      "id": "3",
+      "name": "Islamabad"
+    },
+    {
+      "id": "4",
+      "name": "Faisalabad"
+    },
+    {
+      "id": "5",
+      "name": "Rawalpindi"
+    },
+    {
+      "id": "6",
+      "name": "Multan"
+    },
+    {
+      "id": "7",
+      "name": "Peshawar"
+    },
+    {
+      "id": "8",
+      "name": "Quetta"
+    }
   ],
   "users": [
     {
-      "id": 1,
+      "id": "1",
       "name": "shehroz",
       "password": "password"
+    },
+    {
+      "name": "moris",
+      "business_name": "british engines",
+      "location": "Multan",
+      "whattsapp": "",
+      "parts_condition": "used parts",
+      "whatsapp": "+447700900123",
+      "id": "_A5UGzVanhQ"
     }
-  ]
+  ],
+  "signups": [
+    {
+      "name": "Muhammad Shehroz Shahid",
+      "business_name": "british engines",
+      "location": "Rawalpindi",
+      "whattsapp": "",
+      "parts_condition": "used parts",
+      "whatsapp": "+923467517107",
+      "id": "NzAnvKHpoUo"
+    },
+    {
+      "name": "talha farooq",
+      "business_name": "farooq engines",
+      "location": "Rawalpindi",
+      "whattsapp": "",
+      "parts_condition": "used parts",
+      "id": "3wWoBdRSsmI"
+    },
+    {
+      "name": "khan",
+      "business_name": "khan engines",
+      "location": "Peshawar",
+      "whattsapp": "+92 23232232332",
+      "parts_condition": "used parts",
+      "whatsapp": "2",
+      "id": "yyjssHn2GFM"
+    },
+    {
+      "name": "haris",
+      "business_name": "haris engines",
+      "location": "Multan",
+      "whattsapp": "+92 2323232",
+      "parts_condition": "used parts",
+      "id": "4xCAjcQELOw"
+    },
+    {
+      "name": "usman",
+      "business_name": "usman engnes",
+      "location": "Rawalpindi",
+      "whattsapp": "+92 12121212",
+      "parts_condition": "used parts",
+      "id": "lSR4sfsTUGc"
+    },
+    {
+      "name": "khalid",
+      "business_name": "british engines",
+      "location": "Lahore",
+      "whattsapp": "+92 12121212",
+      "parts_condition": "used parts",
+      "id": "zLN5pOlBAAo"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }

@@ -23,6 +23,10 @@ export const validateUser = (name, password) => {
   })
 }
 
+export const register = (formData) => {
+  return api.post('/signups', formData)
+}
+
 export const logout = () => {
   localStorage.removeItem('name');
   return true;
