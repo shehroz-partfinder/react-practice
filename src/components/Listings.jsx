@@ -1,6 +1,7 @@
 import Listing from "./Listing";
 import { useState, useEffect } from "react";
 import { getListings } from "../api/Api";
+import { showDevelopmentErrorMessages } from "../api/helpers";
 
 function Listings() {
   const [listings, setListings] = useState([]);
@@ -10,7 +11,9 @@ function Listings() {
       .then(response => {
         return setListings(response.data)
       })
-      .catch(error => console.log(error))
+      .catch(error => {
+        showDevelopmentErrorMessages(error)
+      })
   }, [])
   return (
     <>
@@ -27,8 +30,7 @@ function Listings() {
               )
           }
         </div>
-      </section >
-
+      </section>
     </>
   )
 }

@@ -1,6 +1,7 @@
 import Make from "./Make";
 import { useState, useEffect } from "react";
 import { getMakes } from "../api/Api";
+import { showDevelopmentErrorMessages } from "../api/helpers";
 
 function Makes() {
   const [makes, setMakes] = useState([]);
@@ -10,7 +11,9 @@ function Makes() {
       .then(response => {
         return setMakes(response.data)
       })
-      .catch(error => console.log(error))
+      .catch(error => {
+        showDevelopmentErrorMessages(error)
+      })
   }, [])
 
   return (

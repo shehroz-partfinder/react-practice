@@ -211,18 +211,14 @@
   ],
   "users": [
     {
-      "id": "1",
+      "id": 1,
       "name": "shehroz",
       "password": "password"
     },
     {
-      "name": "moris",
-      "business_name": "british engines",
-      "location": "Multan",
-      "whattsapp": "",
-      "parts_condition": "used parts",
-      "whatsapp": "+447700900123",
-      "id": "_A5UGzVanhQ"
+      "id": 2,
+      "name": "talha",
+      "password": "password"
     }
   ],
   "signups": [
