@@ -8,11 +8,8 @@ import NotFound from './pages/NotFound'
 import { Route, Routes, BrowserRouter } from 'react-router-dom'
 import MembersSignUpPage from './pages/MembersSignUpPage'
 import Dashboard from './components/Dashboard'
-<<<<<<< HEAD
 import Test from './components/Test'
-=======
 import DashboardLayout from './Admin/Layouts/DashboardLayout'
->>>>>>> upstream/main
 
 function App() {
   return (
