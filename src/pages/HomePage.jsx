@@ -1,3 +1,4 @@
+import Faqs from "../components/Faqs";
 import Hero from "../components/Hero";
 import Listings from "../components/Listings";
 import Makes from "../components/Makes";
@@ -8,6 +9,7 @@ const HomePage = () => {
       <Hero />
       <Listings />
       <Makes />
+      <Faqs />
     </>
   );
 };

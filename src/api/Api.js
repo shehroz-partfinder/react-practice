@@ -15,3 +15,7 @@ export const getMakes = () => {
 export const cities = () => {
   return api.get('/cities');
 }
+
+export const getFaqs = () => {
+  return api.get('/faqs');
+}
