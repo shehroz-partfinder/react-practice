@@ -4,50 +4,61 @@ import { useState } from 'react';
 import { validateUser } from '../api/auth';
 import { Link, useNavigate } from 'react-router-dom';
 import Spiral from "@/components/spiral";
+import { showDevelopmentErrorMessages } from '../api/helpers';
 
 const LoginPage = () => {
   const navigate = useNavigate();
-  const [name, setName] = useState('');
-  const [password, setPassword] = useState('');
+  const [formData, setFormData] = useState({
+    name: '',
+    password: ''
+  })
+
   const [alert, setAlert] = useState(false);
   const [loader, setLoader] = useState(false);
   const [alertMessage, setAlertMessage] = useState('');
 
-  const login = (e) => {
+  const handleChange = (e) => {
+    const name = e.target.name;
+    const value = e.target.value;
+    setFormData(prevState => ({
+      ...prevState,
+      [name]: value
+    }))
+    console.log(formData)
+  }
+
+  const login = async (e) => {
     e.preventDefault()
     setLoader(true)
 
-    if (name == '') {
+    if (formData.name == '') {
       setAlertMessage('name is required.')
       setAlert(true)
       setLoader(false)
       return
-    } else if (password == '') {
+    } else if (formData.password == '') {
       setAlertMessage('password is required.')
       setAlert(true)
       setLoader(false)
       return
     }
 
-    validateUser(name, password)
-      .then(response => {
-        console.log("data is: " + response.data);
-        if (response.user) {
-          navigate('/');
-        } else {
-          setAlertMessage(response.message);
-          setAlert(true);
-          setLoader(false)
-        }
-      })
-      .catch(error => {
-        console.log(error);
-      })
-    console.log(name, password)
+    try {
+      const response = await validateUser(formData.name, formData.password)
+      if (response.user) {
+        navigate('/');
+      } else {
+        setAlertMessage(response.message);
+        setAlert(true)
+      }
+    } catch (error) {
+      showDevelopmentErrorMessages(error)
+    } finally {
+      setLoader(false)
+    }
   }
-
   return (
-    <section className="w-full h-screen bg-[url('../../public/images/banner-bg.jpg')] bg-cover bg-center bg-no-repeat flex justify-center items-center">
+    <section className="w-full h-screen bg-[url('../../images/banner-bg.jpg')] bg-cover bg-center bg-no-repeat flex justify-center items-center">
       <form
         onSubmit={login}
         className="border-3 border-orange-500 text-center bg-white p-4">
@@ -68,7 +79,7 @@ const LoginPage = () => {
           <input
             type="text"
             name='name'
-            onChange={(e) => setName(e.target.value)}
+            onChange={handleChange}
             placeholder='Username'
             className='w-full px-3 py-2 border-2 border-[#cccccc] rounded-full bg-[#f2f2f2]'
           />
@@ -80,7 +91,7 @@ const LoginPage = () => {
           <input
             type="password"
             name='password'
-            onChange={(e) => setPassword(e.target.value)}
+            onChange={handleChange}
             placeholder='Password'
             className='w-full px-3 py-2 border-2 border-[#cccccc] rounded-full bg-[#f2f2f2]'
           />

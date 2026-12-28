@@ -44,7 +44,7 @@ function Header() {
                           className="w-full text-left px-3 py-2 text-sm font-medium hover:bg-gray-100 cursor-pointer rounded-lg">
                           Logout
                         </button>
-                        <Link to='/dashboard' className="w-full text-left px-3 py-2 text-sm font-medium hover:bg-gray-100 cursor-pointer rounded-lg">
+                        <Link to='/admin' className="w-full text-left px-3 py-2 text-sm font-medium hover:bg-gray-100 cursor-pointer rounded-lg">
                           Dashboard
                         </Link>
                       </div>
