@@ -1,18 +1,13 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 
 function Test() {
-  let [value, newValue] = useState(1);
-  return (
-    <>
-      <h1>Counter Value is {value}</h1>
-      <br />
-      <button style={{
-        backgroundColor: "red",
-        padding: "20px"
-      }} onClick={() => { newValue(value + 1) }}>Click To increase count</button>
-    </>
-  )
+  const [count, setCount] = useState(0);
+
+  useEffect(() => {
+    document.title = "Count: " + count;
+  });
+
+  return <button onClick={() => setCount(count + 1)}>Click: {count}</button>;
 }
 
 export default Test;
-

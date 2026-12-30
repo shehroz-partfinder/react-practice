@@ -221,6 +221,35 @@
       "password": "password"
     }
   ],
+<<<<<<< HEAD
+  "faqs": [
+    {
+      "id": 1,
+      "q": "How do I know what tyre size my car needs?",
+      "ans": "Check the sidewall of your current tyre for a code such as 205/55 R16. You can also check your owner's manual or the placard inside the driver's door frame. If you're unsure, call us with your car's make, model and year."
+    },
+    {
+      "id": 2,
+      "q": "When should I replace my tyres?",
+      "ans": "Replace them when the tread reaches 1.6 mm, or sooner if you see cracks, bulges or deep cuts. Tyres older than five years should be inspected at least once a year."
+    },
+    {
+      "id": 3,
+      "q": "Can I fit bigger alloy wheels on my car?",
+      "ans": "Often, yes. The wheel's bolt pattern, offset and centre bore must suit your car, and the tyre profile should keep the overall diameter close to the original. Contact us to check what fits."
+    },
+    {
+      "id": 4,
+      "q": "What is the difference between wheel balancing and wheel alignment?",
+      "ans": "Balancing evens out the weight around a wheel to stop vibration. Alignment adjusts the wheel angles so your car drives straight and the tyres wear evenly."
+    },
+    {
+      "id": 5,
+      "q": "Can I buy tyres or rims online?",
+      "ans": "We don't sell online. Call us or send an enquiry, and we'll help you choose the right tyres or rims and arrange fitting."
+    }
+  ]
+=======
   "signups": [
     {
       "name": "Muhammad Shehroz Shahid",
@@ -274,4 +303,5 @@
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
+>>>>>>> upstream/main
 }

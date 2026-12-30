@@ -1,6 +1,6 @@
 /* 
 {
-  Server Reponse Errors structure looks something like this....
+  Server Response Errors structure looks something like this....
   data: {
     message: "Server Error"
   },
@@ -18,8 +18,8 @@
 export const showDevelopmentErrorMessages = (error) => {
   if (import.meta.env.VITE_DEVELOPMENT_MODE === true) {
     if(error.response) {
-      console.log("Server response http status: ", error.reponse.status);
-      console.log("Server response data: ", error.reponse.data);
+      console.log("Server response http status: ", error.response.status);
+      console.log("Server response data: ", error.response.data);
     } else if(error.request) {
       console.log("Something went wrong with your request: ", error.request);
     } else {

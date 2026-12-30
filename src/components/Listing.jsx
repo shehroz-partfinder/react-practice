@@ -35,4 +35,5 @@ const Listing = ({ list }) => {
     </>
   )
 }
+
 export default Listing;
