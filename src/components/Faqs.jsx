@@ -1,6 +1,5 @@
-<<<<<<< HEAD
 import Faq from "./Faq";
-import {  getFaqs } from '../api/Api';
+import {  getFaqs } from '../services/faqsServices';
 import { useEffect, useState } from 'react';
 
 const Faqs = () => {
@@ -37,24 +36,3 @@ const Faqs = () => {
 }
 
 export default Faqs;
-=======
-import { ChevronDown } from "lucide-react";
-
-const Faq = () => {
-  return (
-    <>
-      <section>
-        <h1>
-          Frequently Asked Questions
-        </h1>
-        <div className="flex justify-between p-5 bg-white shadow-sm">
-          <p>How Are You?</p>
-          <ChevronDown />
-        </div>
-      </section>
-    </>
-  )
-}
-
-export default Faq;
->>>>>>> upstream/main
