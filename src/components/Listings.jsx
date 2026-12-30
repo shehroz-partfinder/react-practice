@@ -1,7 +1,7 @@
 import Listing from "./Listing";
 import { useState, useEffect } from "react";
-import { getListings } from "../api/Api";
-import { showDevelopmentErrorMessages } from "../api/helpers";
+import { getListings } from "../services/listingServices";
+import { showDevelopmentErrorMessages } from "../utils/helpers";
 
 function Listings() {
   const [listings, setListings] = useState([]);
@@ -15,6 +15,7 @@ function Listings() {
         showDevelopmentErrorMessages(error)
       })
   }, [])
+
   return (
     <>
       <section className="px-10 py-6">

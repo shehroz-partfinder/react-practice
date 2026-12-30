@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { User, ChevronDown } from "lucide-react";
 import { useState } from "react";
-import { logout } from "../api/auth";
+import { logout } from "../services/auth";
 function Header() {
   const [isLoggedIn, setIsLoggedIn] = useState(() => localStorage.getItem('name'));
   const [activeDropdown, setActiveDropdown] = useState(false);
