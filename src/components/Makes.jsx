@@ -1,7 +1,7 @@
 import Make from "./Make";
 import { useState, useEffect } from "react";
-import { getMakes } from "../api/Api";
-import { showDevelopmentErrorMessages } from "../api/helpers";
+import { getMakes } from "../services/makeServices";
+import { showDevelopmentErrorMessages } from "../utils/helpers";
 
 function Makes() {
   const [makes, setMakes] = useState([]);
